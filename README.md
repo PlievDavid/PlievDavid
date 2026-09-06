@@ -70,11 +70,7 @@ public class DavidPliev
 
 ## Статистика GitHub
 
-<div align="center">
-
-![PlievDavid's GitHub stats](https://github-readme-stats.vercel.app/api?username=PlievDavid&show_icons=true&theme=radical&hide_border=true)
-
-</div>
+[![GitHub Streak](https://streak-stats.demolab.com?user=PlievDavid&theme=radical&hide_border=true)](https://git.io/streak-stats)
 
 ---
 
