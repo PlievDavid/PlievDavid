@@ -17,8 +17,6 @@ public class DavidPliev
     public string Фокус => "Языковые технологии и EdTech";
     public string Университет => "СОГУ им. К.Л. Хетагурова";
     public int ГодОкончания => 2028;
-
-    public void Строить() => Console.WriteLine("Инструменты для сохранения осетинского наследия");
 }
 ```
 
