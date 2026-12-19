@@ -1,82 +1,27 @@
-# Hello world! Я Давид 👋
+![Давид Плиев — C# и .NET разработчик](assets/banner.png)
 
-### .NET / C# разработчик
+Разрабатываю веб-приложения и Telegram-ботов. Помогаю автоматизировать работу с заявками, подключать внешние API и добавлять в сервисы функции на базе ИИ.
 
-Я занимаюсь разработкой инструментов для **изучения и сохранения осетинского языка** (ирон æвзаг). Мои интересы — **бэкенд**, **NLP** и **EdTech**.
+**Обсудить проект** · [Telegram](https://t.me/DomainExpansionInfiniteRizz) · [davidpliev2006@gmail.com](mailto:davidpliev2006@gmail.com)
 
-Учусь в **Северо-Осетинском государственном университете** (факультет математики и компьютерных наук), окончание — 2028.
+## Чем могу помочь
 
----
+- **Веб-разработка** — личные кабинеты, панели управления, разграничение доступа и REST API.
+- **Telegram-боты** — диалоги, уведомления, хранение данных и статистика пользователей.
+- **Интеграции** — подключение языковых моделей, машинного перевода и сторонних сервисов.
 
-## О себе
+## Технологии
 
-```csharp
-public class DavidPliev
-{
-    public string Должность => ".NET / C# разработчик";
-    public string Фокус => "Языковые технологии и EdTech";
-    public string Университет => "СОГУ им. К.Л. Хетагурова";
-    public int ГодОкончания => 2028;
-}
-```
+![C#, .NET, ASP.NET Core, PostgreSQL, SQLite, Telegram, Git](assets/stack.png)
 
----
+## Примеры работы
 
-## Избранные проекты
+[![Адӕм — Образовательная платформа. Конструктор курсов, личный словарь и повторение слов по расписанию. ASP.NET Core   /   EF Core   /   PostgreSQL](assets/adam.png)](https://github.com/PlievDavid/DigitalOssetianBook)
 
-### [OssetianVerbsTelegramBot](https://github.com/PlievDavid/OssetianVerbsTelegramBot) `C#` `⭐ 2`
-Телеграм-бот для закрепления типов осетинских глаголов и их спряжений. Тестирует знание типа глагола, окончаний и перевода. Статистика ошибок хранится в SQLite.
+[![Осетинские глаголы — Telegram-бот. Тесты, статистика ошибок и диалоги на осетинском языке с YandexGPT. C#   /   Telegram Bot API   /   SQLite](assets/bot.png)](https://github.com/PlievDavid/OssetianVerbsTelegramBot)
 
-### [OssetianBenchmark](https://github.com/PlievDavid/OssetianBenchmark) `C#` `.NET 8`
-Консольный бенчмарк качества генерации текстов на осетинском языке различными LLM. Использует Playwright для работы с веб-чатами (Luna, GigaChat, Alice) — без API-ключей. Перекрёстное судейство моделей, отчёт в Markdown и Excel.
+[![OssetianBenchmark — SDK для оценки языковых моделей. Сравнение ответов на одних и тех же заданиях и отчёт в Markdown. .NET 8   /   HTTP API   /   LLM](assets/benchmark.png)](https://github.com/PlievDavid/OssetianBenchmark)
 
-### [AdamLanding](https://github.com/PlievDavid/AdamLanding) `HTML`
-Лендинг **Адӕм** — платформы для изучения осетинского языка.
+## Связаться со мной
 
-### [Ossetian Language Learning App](https://github.com/PlievDavid/Ossetian_Language_Learning_App) `HTML`
-Форк платформы для изучения языка с конструктором курсов.
-
-### [CurveSolution](https://github.com/PlievDavid/CurveSolution) `C#`
-Программа для решения уравнений кривых второго порядка.
-
-### [ironingo](https://github.com/PlievDavid/ironingo) `HTML`
-
----
-
-## Стек технологий
-
-| Категория | Технологии |
-|-----------|-----------|
-| **Языки** | C#, Python, HTML/CSS/JS |
-| **Бэкенд** | ASP.NET Core MVC, ASP.NET Core API, Entity Framework, ADO.NET |
-| **Ядро** | .NET, LINQ, ООП, многопоточность, async/await |
-| **Инструменты** | Git/GitHub, SQL, SQLite |
-| **Прочее** | Unity, Playwright, Telegram Bot API |
-
----
-
-## Достижения
-
-- 🏆 **ICPC** — участник квалификационного этапа (2024, 2025)
-- 🚀 **«Образовательный прорыв»** — победитель акселерационной программы для стартапов (Пятигорск)
-- 🥈 **Хакатон O2** — серебряный призёр среди вузов и СПО РСО-Алания (2025)
-- 🤖 **«ИИ, Робототехника и IT-разработки»** — участник межвузовского форума (Пятигорск, 2026)
-- 🏅 **«Фасивад»** — участник республиканского молодёжного форум-конкурса (2026)
-- 🧠 **Проектная школа ML** — призёр (2026)
-
----
-
-## Статистика GitHub
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=PlievDavid&theme=radical&hide_border=true)](https://git.io/streak-stats)
-
----
-
-## Контакты
-
-<div align="center">
-
-[![Telegram](https://img.shields.io/badge/Telegram-@DomainExpansionInfiniteRizz-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/DomainExpansionInfiniteRizz)
-[![Email](https://img.shields.io/badge/Email-davidpliev2006@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:davidpliev2006@gmail.com)
-
-</div>
+Напиши в [Telegram](https://t.me/DomainExpansionInfiniteRizz), что хочешь автоматизировать и как решаешь эту задачу сейчас. Если есть пример или макет, приложи его к сообщению.
